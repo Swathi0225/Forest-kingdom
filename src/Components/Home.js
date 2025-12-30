@@ -6,6 +6,7 @@ import animal4 from "../assets/cheetah.jpg";
 import animal5 from "../assets/giraffe-wild.jpg";
 import animal6 from "../assets/lion.jpg";
 import animal7 from "../assets/zebra.jpg";
+import animal8 from "../assets/panda.jpg";
 
 const animals = [
   {img: animal1, name:"Tiger", life: "15 years" },
@@ -14,7 +15,8 @@ const animals = [
   {img: animal4, name:"cheetah", life: "20 years" },
   {img: animal5, name:"giraffe", life: "25 years" },
   {img: animal6, name:"lion", life: "5 years" },
-  {img: animal7, name:"zebra", life: "15 years" }
+  {img: animal7, name:"zebra", life: "15 years" },
+  {img: animal8, name:"panda", life: "20+ years"}
 
 ];
 
